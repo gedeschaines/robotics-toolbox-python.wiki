@@ -1,4 +1,6 @@
 ###  Welcome to Robotics Toolbox for Python \- Update1 ###
+
+*Revitalization of Peter Corke's open Python version of his venerable Robotics Toolbox for MATLAB.*
 ***
 
 <div align="center">
