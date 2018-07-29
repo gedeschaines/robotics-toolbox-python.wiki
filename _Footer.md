@@ -1,1 +1,1 @@
-**Update on the 'old first attempt' of Peter Corke's Robotics Toolbox for Python &copy; 1993-2018.**
+**Update on the 'old first attempt' of Peter Corke's Robotics Toolbox for Python &copy; 1993-2016.**
