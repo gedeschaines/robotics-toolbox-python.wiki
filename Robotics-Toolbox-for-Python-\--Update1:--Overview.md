@@ -1,4 +1,4 @@
-#### Robotics Toolbox for Python - Update 1 ####
+#### Robotics Toolbox for Python \- Update 1 ####
 
 This is a 1st update on the '[**old first attempt**](https://github.com/petercorke/robotics-toolbox-python)' at creating an open Python version of Peter Corke's [**Robotics Toolbox for MATLAB (RTB)**](http://petercorke.com/wordpress/toolboxes/robotics-toolbox). Although the RTB for Python repository has languished over the past decade, there may still be some interest in its revival; even in its dated and rudimentary form. At this point, there is no intent to morph RTB for Python into another feature rich robot simulation tool extensively dependent on 3rd party packages and libraries. However, it should be noted that the present RTB for Python architecture relies exclusively on the 'pylab' convenience module, a practice not recommended by Matplotlib developers.
 
