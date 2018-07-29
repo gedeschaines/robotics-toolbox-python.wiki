@@ -1,4 +1,4 @@
-###  Welcome to Robotics Toolbox for Python \-\- Update1 ###
+###  Welcome to Robotics Toolbox for Python \- Update1 ###
 ***
 
 <div align="center">
