@@ -6,7 +6,7 @@ This is a 1st update on the '[**old first attempt**](https://github.com/gedescha
 **For those interested in an active Robotics Toolbox for Python port, Peter Corke
 directs your attention to his current official release of [Robotics Toolbox for Python (RTB-P)](https://github.com/petercorke/robotics-toolbox-python).**
 
-The master branch of this repository has not been altered from the forked [master](https://github.com/petercorke/robotics-toolbox-python) branch. The [update1](https://github.com/gedeschaines/robotics-toolbox-python/tree/update1) branch holds latest development version for this RTB for Python update effort. Presently the scope of the update effort is primarily focused on providing a basic graphics animation capability and bringing RTB for Python core functionality up to the level of RTB v9.8.
+The [master](https://github.com/gedeschaines/robotics-toolbox-python/tree/master) branch of this repository has not been altered from the forked original robotics-toolbox-python master branch. The [update1](https://github.com/gedeschaines/robotics-toolbox-python/tree/update1) branch holds latest development version for this RTB for Python update effort. Presently the scope of the update effort is primarily focused on providing a basic graphics animation capability and bringing RTB for Python core functionality up to the level of RTB for MATLAB<sup>&reg;</sup> v9.8.
 
 This Wiki will be used to showcase latest examples of updated RTB for Python utilization and functionality. The examples will be presented as [Jupyter](http://jupyter.org/) notebooks.
 
